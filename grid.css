@@ -1,0 +1,48 @@
+.box{
+  padding: 0px;
+  margin: 5px;
+}
+
+/* .profile-pic{
+    width: 100px;
+    height: 110px;
+    border-radius: 50%;
+    border: 3px solid #ef6c00;
+    object-fit: cover;
+    margin: 20px auto;
+   
+    display: block;
+    background: #ddd;
+  }
+.profile-pic > img{
+  height: 110px;
+  width: 100px;
+  border-radius: 50%;
+} */
+
+
+.parent {
+  height: 80%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Default - 4 columns for laptop */
+  gap: 0px;
+  padding: 15px;
+  margin: 10px;
+}
+
+@media (max-width: 768px) { /* For phones and smaller screens */
+  .parent {
+    grid-template-columns: 1fr; /* 1 column on small screens */
+  }
+}
+
+/* Optional styling for grid items */
+.parent > div {
+  color:black;
+  background-color: white;
+  font-size: 1rem;
+  text-align: left;
+  padding: 5px 0;
+  border-radius: 5px;
+}
+

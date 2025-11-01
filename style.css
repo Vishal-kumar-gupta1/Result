@@ -1,0 +1,373 @@
+
+    /* Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      display: block;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #333;
+      line-height: 1.0;
+    }
+
+    /* Header */
+    header {
+      background: #fff;
+      display: flex;
+      align-items: center;
+      padding: 10px 10px;
+      border-bottom: 1px solid #ddd;
+      position: relative;
+    }
+
+    .logo-section {
+      display: flex;
+      align-items: center;
+      gap: 0px;
+      flex: 1;
+    }
+
+    .logo-section img {
+      height: 120px;
+      object-fit: contain;
+    }
+
+    nav.nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #222;
+    }
+
+    nav.nav-desktop > div,
+    nav.nav-desktop > a {
+      cursor: pointer;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 22px;
+      left: 0;
+      background: #fff;
+      box-shadow: 0 1px 5px rgba(0,0,0,0.15);
+      font-weight: normal;
+      min-width: 130px;
+      z-index: 100;
+      border-radius: 2px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    nav.nav-desktop a.btn-register {
+      background-color: #f58220;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 4px;
+      text-decoration: none;
+      border: none;
+      font-weight: bold;
+    }
+
+    nav.nav-desktop button.btn-login {
+      background: none;
+      border: 1.5px solid #f58220;
+      color: #f58220;
+      padding: 7px 15px;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+ 
+    .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown-btn {
+            background-color: #fff;
+            color: #333;
+            padding: 5px 5px;
+            font-size: 20px;
+            border: none;
+            cursor: pointer;
+            font-family: Arial, sans-serif;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 10px 14px;
+            text-decoration: none;
+            display: block;
+            font-size: 18px;
+            font-family: Arial, sans-serif;
+        }
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .dropdown:hover .dropdown-btn {
+            background-color: #eee;
+}
+
+
+
+.dropdown-content.show { display: block; }
+.submenu-content.show { display:block;
+}
+
+
+.dropbtn {
+  background-color: #fff;
+  color: #d35400;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 2px solid #f39c12;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  left: 0;
+  background-color: #f9f9f9;
+  min-width: 200px;
+  border-radius: 8px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content .submenu {
+  position: relative;
+}
+
+.submenu-btn {
+  background: #fff;
+  border: none;
+  color: #333;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.submenu-content {
+  display: none;
+  position: absolute;
+  left: 100%;
+  top: 0;
+  background: #fff;
+  min-width: 180px;
+  border-radius: 8px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.18);
+}
+
+.submenu-content a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #222;
+  border-bottom: 1px solid #eee;
+}
+
+.submenu-content a:last-child {
+  border-bottom: none;
+}
+
+
+nav.nav-desktop button.btn-help {
+      background-color: #0033a0;
+      border: none;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Hamburger - Mobile */
+    .hamburger {
+      display: none;
+      font-size: 25px;
+      cursor: pointer;
+    }
+
+    /* Side menu */
+    .side-menu {
+      position: fixed;
+      top: 0;
+      left: -280px;
+      width: 280px;
+      height: 100vh;
+      background: white;
+      box-shadow: 3px 0 10px rgba(0,0,0,0.4);
+      padding: 25px 15px;
+      transition: left 0.3s ease;
+      overflow-y: auto;
+      z-index: 200;
+    }
+
+    .side-menu.open {
+      left: 0;
+    }
+
+    .side-menu .close-btn {
+      font-size: 28px;
+      cursor: pointer;
+      margin-bottom: 25px;
+    }
+
+    .side-menu button,
+    .side-menu a {
+      display: block;
+      text-align: center;
+      width: 100%;
+      margin-bottom: 20px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: none;
+      border-radius: 5px;
+      padding: 10px 0;
+      border: none;
+    }
+
+    .side-menu .btn-register {
+      background-color: #f58220;
+      color: white;
+      border: none;
+      height: 40px;
+      text-align: center;
+    }
+    .side-menu .btn-login {
+      background: none;
+      border: 2px solid #f58220;
+      color: #f58220;
+    }
+    .side-menu .btn-help {
+      background-color: #0033a0;
+      color: white;
+      border: none;
+    }
+
+    .side-menu .section-title {
+      color: #888;
+      margin-top: 10px;
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 13px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    .side-menu .important-links {
+      cursor: pointer;
+      font-weight: 600;
+      color: #222;
+      font-size: 14px;
+      border: none;
+      background: none;
+      padding-left: 0;
+    }
+
+    a{
+      text-decoration: none;
+            
+    }
+    
+    .profile-pic {
+      text-align: center;
+      margin-bottom: 20px;
+       margin-top: 20px;
+    }
+
+    .profile-pic img {
+      width: 100px;
+      height: 110px;
+      border-radius: 50%;
+      border: 3px solid #f58220;
+      object-fit: cover;
+    }
+
+  h1{
+    padding: 20px 10px 10px 10px;
+    margin: 10px;
+  }
+
+.parent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Default - 4 columns for laptop */
+  gap: 5px;
+  padding: 10px;
+}
+
+  
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav.nav-desktop {
+        display: none;
+      }
+
+      .hamburger {
+        display: block;
+      }
+      .logo-section img {
+      height: 60px;
+      object-fit: cover;
+    }
+
+      .parent {
+    grid-template-columns: 1fr; /* 1 column on small screens */
+  }
+}
+
+/* Optional styling for grid items */
+.parent > div {
+  
+  color: white;
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 20px 0;
+  border-radius: 5px;
+
+      .details-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      .profile-pic-container {
+        margin-bottom: 10px;
+      }
+    }
+  
+
